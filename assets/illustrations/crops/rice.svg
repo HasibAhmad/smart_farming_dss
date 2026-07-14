@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <path d="M12 56C20 30 28 20 32 12 36 20 44 30 52 56" fill="none" stroke="#6b8a52" stroke-width="2.4" stroke-linecap="round"/>
+  <ellipse cx="20" cy="16" rx="2.5" ry="1.4" fill="#c0b07a" transform="rotate(-12 20 16)"/>
+  <ellipse cx="44" cy="16" rx="2.5" ry="1.4" fill="#c0b07a" transform="rotate(12 44 16)"/>
+  <ellipse cx="22.4" cy="24" rx="2.5" ry="1.4" fill="#c0b07a" transform="rotate(-12 22.4 24)"/>
+  <ellipse cx="41.6" cy="24" rx="2.5" ry="1.4" fill="#c0b07a" transform="rotate(12 41.6 24)"/>
+  <ellipse cx="24.8" cy="32" rx="2.5" ry="1.4" fill="#c0b07a" transform="rotate(-12 24.8 32)"/>
+  <ellipse cx="39.2" cy="32" rx="2.5" ry="1.4" fill="#c0b07a" transform="rotate(12 39.2 32)"/>
+  <ellipse cx="27.2" cy="40" rx="2.5" ry="1.4" fill="#c0b07a" transform="rotate(-12 27.2 40)"/>
+  <ellipse cx="36.8" cy="40" rx="2.5" ry="1.4" fill="#c0b07a" transform="rotate(12 36.8 40)"/>
+  <ellipse cx="29.6" cy="48" rx="2.5" ry="1.4" fill="#c0b07a" transform="rotate(-12 29.6 48)"/>
+  <ellipse cx="34.4" cy="48" rx="2.5" ry="1.4" fill="#c0b07a" transform="rotate(12 34.4 48)"/>
+</svg>

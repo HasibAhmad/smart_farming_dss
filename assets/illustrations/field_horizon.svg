@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f3deb3"/>
+      <stop offset="1" stop-color="#f1d6c0"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#b69c5e"/>
+      <stop offset="1" stop-color="#8a7a3e"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="200" fill="url(#sky)"/>
+  <circle cx="270" cy="78" r="28" fill="#d99a3a" opacity=".85"/>
+  <path d="M0 130 L40 90 L80 110 L130 70 L170 100 L220 80 L270 110 L320 90 L360 105 L360 200 L0 200Z" fill="#8a6e4a" opacity=".55"/>
+  <path d="M0 150 L60 110 L120 140 L180 105 L250 135 L320 120 L360 140 L360 200 L0 200Z" fill="#6b4a26" opacity=".7"/>
+  <path d="M0 200 L0 165 Q180 145 360 165 L360 200Z" fill="url(#field)"/>
+  <path d="M0 178 Q180 168 360 178" stroke="#5a4318" stroke-opacity=".25" stroke-width="1" fill="none"/>
+  <path d="M0 182 Q180 171 360 182" stroke="#5a4318" stroke-opacity=".25" stroke-width="1" fill="none"/>
+  <path d="M0 186 Q180 174 360 186" stroke="#5a4318" stroke-opacity=".25" stroke-width="1" fill="none"/>
+  <path d="M0 190 Q180 177 360 190" stroke="#5a4318" stroke-opacity=".25" stroke-width="1" fill="none"/>
+  <path d="M0 194 Q180 180 360 194" stroke="#5a4318" stroke-opacity=".25" stroke-width="1" fill="none"/>
+  <path d="M0 198 Q180 183 360 198" stroke="#5a4318" stroke-opacity=".25" stroke-width="1" fill="none"/>
+  <g transform="translate(80 158)">
+    <rect x="-1.5" y="0" width="3" height="14" fill="#3a2a14"/>
+    <circle cx="0" cy="-4" r="10" fill="#558a3e"/>
+  </g>
+</svg>

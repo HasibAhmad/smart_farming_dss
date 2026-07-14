@@ -1,0 +1,61 @@
+name: flutter-ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.38.9'
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Generate localizations
+        run: flutter gen-l10n
+
+      - name: Format check
+        run: dart format --set-exit-if-changed lib test
+
+      - name: Analyze
+        run: flutter analyze
+
+      - name: Test
+        run: flutter test --coverage
+
+      - name: Upload coverage
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coverage
+          path: coverage/
+
+  pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pipeline deps
+        working-directory: data_pipeline
+        run: pip install pandas openpyxl pyyaml unidecode rich
+      - name: Pipeline self-checks (skipped if source files absent)
+        run: |
+          if [ -f "data_pipeline/source_files/Agronomic_Table_جدول_اگرانومیکی2.xlsx" ]; then
+            bash scripts/run_pipeline.sh
+          else
+            echo "Source files not in repo (expected); skipping pipeline run."
+          fi

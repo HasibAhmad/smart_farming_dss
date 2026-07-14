@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <circle cx="26" cy="28" r="5" fill="#6e3a6a" stroke="#3f1a3a" stroke-width="0.7"/>
+  <circle cx="34" cy="28" r="5" fill="#6e3a6a" stroke="#3f1a3a" stroke-width="0.7"/>
+  <circle cx="42" cy="28" r="5" fill="#6e3a6a" stroke="#3f1a3a" stroke-width="0.7"/>
+  <circle cx="22" cy="36" r="5" fill="#6e3a6a" stroke="#3f1a3a" stroke-width="0.7"/>
+  <circle cx="30" cy="36" r="5" fill="#6e3a6a" stroke="#3f1a3a" stroke-width="0.7"/>
+  <circle cx="38" cy="36" r="5" fill="#6e3a6a" stroke="#3f1a3a" stroke-width="0.7"/>
+  <circle cx="26" cy="44" r="5" fill="#6e3a6a" stroke="#3f1a3a" stroke-width="0.7"/>
+  <circle cx="34" cy="44" r="5" fill="#6e3a6a" stroke="#3f1a3a" stroke-width="0.7"/>
+  <circle cx="30" cy="52" r="5" fill="#6e3a6a" stroke="#3f1a3a" stroke-width="0.7"/>
+  <path d="M26 22 Q14 14 12 8 Q22 12 30 22" fill="#558a3e"/>
+</svg>

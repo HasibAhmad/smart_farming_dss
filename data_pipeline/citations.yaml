@@ -1,0 +1,153 @@
+# Citation registry — every academic source used in the DSS rule base.
+# Each entry's key is referenced by `citation_key` columns in the SQLite tables
+# and by docs/thesis-appendix/citations.bib.
+#
+# Format:
+#   <key>:
+#     type: book|article|report|website|dataset
+#     authors: [...]
+#     year: YYYY
+#     title: ...
+#     publisher: ...
+#     url: ...
+#     access_date: YYYY-MM-DD   # for web sources
+#     used_for: [list of which tables/columns reference this]
+
+ahmadzai_2019:
+  type: thesis
+  authors: ["Ahmadzai, H."]
+  year: 2019
+  title: "Development and diversification of small-scale agriculture in Afghanistan"
+  publisher: "University of Nottingham"
+  used_for: ["thesis introduction", "problem statement"]
+
+ayim_2022:
+  type: article
+  authors: ["Ayim, C.", "Kassahun, A.", "Tekinerdogan, B.", "Addison, C."]
+  year: 2022
+  title: "Adoption of ICT innovations in the agriculture sector in Africa: A systematic literature review"
+  url: "https://arxiv.org/abs/2009.01333"
+  used_for: ["literature review"]
+
+bonfante_2025:
+  type: article
+  authors: ["Bonfante, A.", "Basile, A.", "Acutis, M.", "et al."]
+  year: 2025
+  title: "Digital tools and decision support systems in agroecology: Benefits, challenges, and practical implementations"
+  journal: "Agronomy"
+  volume: 13
+  number: 1
+  pages: 121
+  doi: "10.3390/agronomy13010121"
+  used_for: ["literature review", "DSS architecture justification"]
+
+fao_2020_soil_atlas:
+  type: report
+  authors: ["FAO"]
+  year: 2020
+  title: "The Islamic Republic of Afghanistan Soil Atlas. Volume 1: Maps derived from soil survey of twenty-six districts of nine provinces"
+  publisher: "Food and Agriculture Organization of the United Nations"
+  address: "Kabul"
+  used_for: ["soil_fao_classes", "province_climate_zones"]
+
+fao_naez_atlas:
+  type: report
+  authors: ["FAO", "IIASA"]
+  year: 2020
+  title: "Afghanistan's Agro-Ecological Zoning Atlas, Part 2: Agro-ecological assessments"
+  publisher: "Food and Agriculture Organization of the United Nations"
+  url: "https://www.fao.org/geospatial/resources/detail/en/c/1603437/"
+  access_date: "2026-04-30"
+  used_for: ["province_climate_zones"]
+
+fao_aez_afg:
+  type: report
+  authors: ["FAO"]
+  year: 2018
+  title: "The Islamic Republic of Afghanistan. Agro-Ecological Zoning"
+  publisher: "Food and Agriculture Organization of the United Nations"
+  url: "https://openknowledge.fao.org/server/api/core/bitstreams/c8059768-6b22-4705-ab26-64dc28a6c34a/content"
+  access_date: "2026-04-30"
+  used_for: ["province_climate_zones", "elevation_band"]
+
+fao_itu_2016:
+  type: report
+  authors: ["FAO", "ITU"]
+  year: 2016
+  title: "E-agriculture strategy guide"
+  publisher: "Food and Agriculture Organization of the United Nations and International Telecommunication Union"
+  url: "https://www.fao.org/3/i5564e/i5564e.pdf"
+  used_for: ["literature review"]
+
+qasimi_2024:
+  type: article
+  authors: ["Qasimi, F.", "Shahidzay, A. K.", "Fazli, A."]
+  year: 2024
+  title: "Challenges and Opportunities of the Internet of Things in Agriculture in Afghanistan"
+  journal: "Environmental and Social Research Journal (ESRJ)"
+  note: "Special Issue: Green Revolution for Self-Sufficient Afghanistan"
+  pages: "61-70"
+  url: "https://esrj.edu.af/esrj/article/view/48"
+  used_for: ["literature review", "problem statement"]
+
+raza_2022:
+  type: article
+  authors: ["Raza, S. A.", "Shabbir, M. S.", "Qureshi, M. A.", "Khan, N."]
+  year: 2022
+  title: "Mobile internet technology adoption for sustainable agriculture: Evidence from wheat farmers in Pakistan"
+  journal: "Applied Sciences"
+  volume: 12
+  number: 10
+  pages: 4902
+  doi: "10.3390/app12104902"
+  used_for: ["literature review"]
+
+mail_agronomic_1403:
+  type: dataset
+  authors: ["Ministry of Agriculture, Irrigation and Livestock (MAIL) Afghanistan"]
+  year: 2024
+  title: "Agronomic Table (جدول اگرانومیکی) 1403"
+  publisher: "MAIL"
+  used_for: ["agronomic_guidelines"]
+
+mail_calendar_1403:
+  type: dataset
+  authors: ["Ministry of Agriculture, Irrigation and Livestock (MAIL) Afghanistan"]
+  year: 2024
+  title: "National Crop Calendar (جنتری کشت به سطح کشور) 1403"
+  publisher: "MAIL"
+  used_for: ["crop_calendar"]
+
+mail_production_1403:
+  type: dataset
+  authors: ["Ministry of Agriculture, Irrigation and Livestock (MAIL) Afghanistan"]
+  year: 2024
+  title: "Production and Area (ساحه و تولید) 1403"
+  publisher: "MAIL"
+  used_for: ["production_area", "provinces"]
+
+mail_imports_1403:
+  type: dataset
+  authors: ["Ministry of Agriculture, Irrigation and Livestock (MAIL) Afghanistan"]
+  year: 2024
+  title: "Chemical Fertilizer Imports (واردات کود های کیمیاوی) 1403"
+  publisher: "MAIL"
+  used_for: ["fertilizer_imports"]
+
+fao_crop_rotation:
+  type: report
+  authors: ["FAO"]
+  year: 2010
+  title: "Crop Rotation - Conservation Agriculture, principles and benefits"
+  publisher: "Food and Agriculture Organization of the United Nations"
+  used_for: ["rotation_principles", "crop_rotation_compat"]
+  note: "Used as authoritative source for general rotation principles. Specific Afghan adaptation requires expert review."
+
+cabi_crop_compendium:
+  type: website
+  authors: ["CABI"]
+  year: 2024
+  title: "CABI Crop Protection Compendium"
+  url: "https://www.cabi.org/cpc/"
+  used_for: ["crops scientific names", "crop_aliases", "crop translations"]
+  access_date: "2026-04-30"

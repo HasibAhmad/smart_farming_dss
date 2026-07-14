@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 56">
+  <!-- bag body -->
+  <path d="M6 6 Q6 0 12 0 H22 Q28 0 28 6 V50 Q28 56 24 56 H10 Q6 56 6 50 Z"
+        fill="#ffffff"/>
+  <!-- label band -->
+  <rect x="8" y="14" width="18" height="8" rx="2" fill="#ffffff" opacity="0.5"/>
+</svg>
